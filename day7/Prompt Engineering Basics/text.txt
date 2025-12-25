@@ -1,0 +1,64 @@
+Prompt 1: Summarize API Spec
+
+Prompt Template:
+
+You are an API documentation expert.
+Summarize the following API specification in simple terms.
+Include endpoint, request, response, and errors.
+
+Sample Input:
+
+POST /login
+Body: email, password
+Response: token
+
+Sample Output:
+
+Endpoint: POST /login  
+Purpose: Authenticate user  
+Request: email and password  
+Response: JWT token  
+Errors: Invalid credentials
+
+Prompt 2: Explain This Function
+
+Prompt Template:
+
+Explain the following function line by line.
+Mention purpose, input, output, and example usage.
+
+
+Sample Input:
+
+def add(a, b):
+    return a + b
+
+
+Sample Output:
+
+Purpose: Adds two numbers  
+Inputs: a, b (integers)  
+Output: Sum of a and b  
+Example: add(2,3) → 5
+
+Prompt 3: Suggest Edge Cases for This Endpoint
+
+Prompt Template:
+
+You are a backend API reviewer.
+Suggest possible edge cases for the following endpoint.
+
+
+Sample Input:
+
+POST /register (username, email, password)
+
+
+Sample Output:
+
+- Empty fields
+- Invalid email format
+- Weak password
+- Duplicate email
+- Very long input values
+

@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+requests
+python-dotenv
+pydantic
+
+
+#pip install -r requirements.txt
+
+
+# | Package       | Why it is required         |
+# | ------------- | -------------------------- |
+# | fastapi       | Backend API framework      |
+# | uvicorn       | ASGI server to run FastAPI |
+# | requests      | Call Hugging Face API      |
+# | python-dotenv | Load API key from `.env`   |
+# | pydantic      | Validate POST JSON body    |
